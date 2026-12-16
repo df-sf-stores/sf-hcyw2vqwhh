@@ -22,7 +22,7 @@ import {
   type CheckoutStepId,
   type DeliveryOption,
   type FieldProblem,
-} from '@dripfunnel/storefront-core/theme'
+} from '@shopevy/storefront-core/theme'
 import { Notice } from '../Notice'
 import { Retry } from './Retry'
 import shop from '../../styles/shop.module.css'

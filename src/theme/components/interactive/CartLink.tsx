@@ -1,6 +1,6 @@
 'use client'
 
-import { Link, useCart, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useCart, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/wishlist.module.css'
 
 /** The header's bag: goes to the cart and shows how many items it holds, updating as soon as something is added. */

@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, type ReactNode } from 'react'
-import { useInView, useReducedMotion } from '@dripfunnel/storefront-core/theme'
+import { useInView, useReducedMotion } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/floating.module.css'
 
 // The bottom-right buttons: whatever the layout passes in (the WhatsApp link), with "Back to top" above it.

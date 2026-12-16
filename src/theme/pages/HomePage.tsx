@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { Image, Link, ThemeImage, useCollections, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, ThemeImage, useCollections, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { GridPlaceholder, ProductGrid } from '../components/ProductCard'
 import { Layout } from '../components/Layout'
 import { HeroSlider } from '../components/interactive/HeroSlider'

@@ -1,6 +1,6 @@
 'use client'
 
-import { navigate, SearchField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { navigate, SearchField, useStorefront } from '@shopevy/storefront-core/theme'
 
 // Characters that would break or change a query value; everything else the browser encodes itself.
 // '%' goes first, so the escapes added after it aren't escaped again.

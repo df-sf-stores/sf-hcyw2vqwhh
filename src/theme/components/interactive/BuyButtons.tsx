@@ -1,7 +1,7 @@
 'use client'
 
 import { useId, useState } from 'react'
-import { AddToCart, BuyNow, Link, TextField, useStorefront, type GiftRecipient, type ProductPage } from '@dripfunnel/storefront-core/theme'
+import { AddToCart, BuyNow, Link, TextField, useStorefront, type GiftRecipient, type ProductPage } from '@shopevy/storefront-core/theme'
 import { WishlistButton } from './Wishlist'
 import shop from '../../styles/shop.module.css'
 import styles from '../../styles/product.module.css'

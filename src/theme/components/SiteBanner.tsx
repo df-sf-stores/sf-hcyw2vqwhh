@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../styles/banner.module.css'
 
 // The full-width green banner above the footer on every page (Layout.tsx). Its words are under common.banner.

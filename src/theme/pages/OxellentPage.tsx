@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import styles from '../styles/oxellent.module.css'
 

@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { GridPlaceholder, ProductGrid } from '../components/ProductCard'
 import styles from '../styles/about.module.css'

@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { ThemeImage } from '@dripfunnel/storefront-core/theme'
+import { ThemeImage } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/loader.module.css'
 
 // The loading screen: the logo above a running cow, shown on the home page only (Layout's `loader`), so moving between
